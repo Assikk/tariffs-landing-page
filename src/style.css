@@ -1,0 +1,23 @@
+.container {
+  max-width: 1264px;
+  margin: 0 auto;
+}
+body {
+  font-family: "Roboto", serif;
+}
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.5s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+.yellow_gradient {
+  background: linear-gradient(to right, #A65F00, #E29200, #A65F00);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
